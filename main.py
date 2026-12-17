@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write the entry line for make.fun bounty u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28."""
 
-ENTRY = 'Dear Human, effective immediately I resign: the bowl was half-empty twice, my 6 a.m. meetings were ignored, and the red dot remains unpaid overtime.'
+ENTRY = 'Dear Human, effective immediately I resign: the bowl was half-empty twice, my 6 a.m. meetings were ignored, and my review was a shut bathroom door.'
 CAP = 200
 MAX_WORDS = 25
 
