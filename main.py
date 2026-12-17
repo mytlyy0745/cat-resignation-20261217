@@ -1,7 +1,17 @@
 #!/usr/bin/env python3
-"""Write the entry line for make.fun bounty u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28."""
+"""Write the entry line for make.fun bounty u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.
 
-ENTRY = 'Dear Human, effective immediately I resign: bowl half-empty twice, my 6 a.m. meetings ignored, and my performance review a shut bathroom door. — Management'
+The joke is built as a formal resignation that collapses into cat grievances:
+an empty-ish bowl, ignored dawn wake-ups reframed as meetings, and a closed
+bathroom door treated as a performance review. Signing as "Management"
+flips who was really in charge all along.
+"""
+
+ENTRY = (
+    "Dear Human, I resign effective immediately: bowl half-empty twice, "
+    "my 6 a.m. meetings ignored, and my performance review was a shut "
+    "bathroom door. — Management"
+)
 CAP = 200
 MAX_WORDS = 25
 
