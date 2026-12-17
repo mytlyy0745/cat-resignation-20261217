@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/mytlyy0745/cat-resignation-20261217/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/mytlyy0745/cat-resignation-20261217/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
-> Dear Human, effective immediately I resign: the bowl was half-empty twice, my 6 a.m. meetings were ignored, and my review was a shut bathroom door.
+> Dear Human, effective immediately I resign: bowl half-empty twice, my 6 a.m. meetings ignored, and my performance review a shut bathroom door. — Management
 
-148 characters including the trailing newline (cap 200), 25 words.
+156 characters including the trailing newline (cap 200), 24 words.
 
 ## How to run
 
